@@ -1,0 +1,79 @@
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 5px;
+  width: 200px;
+  margin-top: 10px;
+}
+
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.image-container img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.description {
+  margin: 0 0 10px 0;
+}
+
+.bottom-row {
+  display: flex;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.page-btn {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.page-btn.active {
+  font-weight: bold;
+  background-color: #eee;
+}
+
+.page-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.loading-state {
+  opacity: 0.5;
+}
